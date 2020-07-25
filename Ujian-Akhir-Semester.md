@@ -70,15 +70,15 @@ Bismillahirrahmanirrahim
 
 2. Kemudian tambahkan coding sesuai dengan materi yang sudah diberikan pada *app.component.html* untuk menampilkan gambar dengan nama seperti di bawah ini
 
-   ![image](https://user-images.githubusercontent.com/62317649/88409227-dbb9de00-cdfe-11ea-8fab-44c383f3d8a7.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88457828-c2bf3480-ceb3-11ea-8292-efa42550fa1b.png)
    
 3. Lalu tambahkan coding CSS pada *app.component.css* untuk membuat tampilan card yang memiliki batas 100px di kanan dan kiri serta batas 50px di atas dan di bawah. Seperti di bawah ini
 
-   ![image](https://user-images.githubusercontent.com/62317649/88409352-09068c00-cdff-11ea-8e95-a0a939bc89c2.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88457470-f2b90880-ceb0-11ea-978d-57327d7a36fd.png)
 
 4. Maka tampilan akan menjadi seperti di bawah ini
 
-
+   ![image](https://user-images.githubusercontent.com/62317649/88457848-d9fe2200-ceb3-11ea-9663-933a71d51813.png)
 
 ### Membuat List Menu
 
@@ -90,4 +90,114 @@ Bismillahirrahmanirrahim
 
    ![image](https://user-images.githubusercontent.com/62317649/88412391-b2e81780-ce03-11ea-863c-d5d4f8ff3bbf.png)
 
-3. Maka tampilan localhost akan menjadi seperti ini 
+3. Maka tampilan localhost akan menjadi seperti ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/88458513-c5705880-ceb8-11ea-86b2-1a94cda66441.png)
+
+### Dialog Penambahan Alamat
+
+1. Lalu membuat modul dialog, form, dan input tambahkan pada *app.module.ts*, seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/88458036-3ca3ed80-ceb5-11ea-9181-bf9c98885450.png)
+
+2. Selanjutnya tambahkan component baru untuk dialog melalui terminal **ng generate component tambah-tamu**, maka akan menjadi seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/88458114-c0f67080-ceb5-11ea-806d-c6f0ec2e5ab8.png)
+
+3. Komponen baru yang sudah ditambahkan secara otomatis menambahkan kode baru pada *app.module.ts*
+
+   ![image](https://user-images.githubusercontent.com/62317649/88458175-627dc200-ceb6-11ea-8af5-40f40caed10a.png)
+
+4. Karena komponen tersebut akan ditampilkan sebagai Dialog, maka kita perlu menambahkan pada atribut seperti di bawah ini pada *app.module.ts*
+
+   ![image](https://user-images.githubusercontent.com/62317649/88458225-c0120e80-ceb6-11ea-9262-f042cb688a6f.png)
+
+5. Untuk mendesain HTML maka tambahkan tamu baru pada file *tambah-tamu.component.html*.
+
+   ![image](https://user-images.githubusercontent.com/62317649/88458756-80e5bc80-ceba-11ea-8e89-f59bcbaf8105.png)
+
+6. Kemudian tambahkan perintah untuk menampilkan dialog dengan menambahkan code pada *app.component.ts*
+
+   ![image](https://user-images.githubusercontent.com/62317649/88458437-43802f80-ceb8-11ea-9749-b36232240f7c.png)
+
+7. Menambahkan trigger pada tomol **tambah tamu**, dengan menggunakan perintah (click)="tambahTamu()" pada file *app.component.html*
+
+   ![image](https://user-images.githubusercontent.com/62317649/88458493-8e9a4280-ceb8-11ea-887f-7fd2955c5b75.png)
+
+8. Maka tampilan sementara akan seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/88458836-fd789b00-ceba-11ea-8ac2-517411f00020.png)
+
+
+### Dialog Detail Alamat
+1. Selanjutnya menambahkan detail-alamat dengan melakukan perintah pada cmd **ng generate component detail-alamat**
+
+   ![image](https://user-images.githubusercontent.com/62317649/88458958-bc34bb00-cebb-11ea-8005-9efe37501edb.png)
+
+2. Kemudian tambahkan code pada *detail-alamat.component.html* seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/88459040-5268e100-cebc-11ea-9fbb-21cd7fca98b9.png)
+
+3. Tambahkan komponen detail-alamat yang sudah ada ke dalam entrycomponent pada *app.module.ts*
+
+   ![image](https://user-images.githubusercontent.com/62317649/88459064-90fe9b80-cebc-11ea-9e32-23c6ad38d385.png)
+
+4. Jika sudah kemudian tambahkan komponen detailalamatcomponent dan fungsi membuka dialog pada *app.component.ts*
+
+   ![image](https://user-images.githubusercontent.com/62317649/88459129-1f731d00-cebd-11ea-985e-714270673eef.png)
+
+5. Lalu panggil fungsi detailAlamat() melalui tombol DETAIL pada list menu di *app.component.html*
+
+   ![image](https://user-images.githubusercontent.com/62317649/88459157-5d704100-cebd-11ea-8d18-0c0f6476178f.png)
+
+6. Maka tampilan akan menjadi seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/88459422-aaedad80-cebf-11ea-9b91-5a20ee0f5d0b.png)
+
+### Membuat Dialog Konfirmasi Hapus Data
+1. Selanjutnya membuat komponen dialog-konfirmasi menggunakan perintah **ng g c dialog-konfirmasi**
+
+   ![image](https://user-images.githubusercontent.com/62317649/88459592-c73e1a00-cec0-11ea-9869-e21783906801.png)
+
+2. Kemudian menambahkan dialogkonfirmasicomponent pada atribut entrycomponent pada *app.module.ts*
+
+   ![image](https://user-images.githubusercontent.com/62317649/88459620-ef2d7d80-cec0-11ea-8c85-34a9bc64e9c1.png)
+
+3. Lalu import komponen DialogKonfirmasiComponent pada *app.component.ts* dan tambahkan fungsi untuk menampilkan dialog.
+
+   ![image](https://user-images.githubusercontent.com/62317649/88459702-8d214800-cec1-11ea-8ec6-5d1ba1d60ace.png)
+
+4. Kemudian tambahkan kode HTML pada file dialog-konfirmasi/dialog-konfirmasi.html
+
+   ![image](https://user-images.githubusercontent.com/62317649/88459723-bb9f2300-cec1-11ea-9596-615de4c77fe0.png)
+
+5. Selanjutnya tambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.component.ts
+
+   ![image](https://user-images.githubusercontent.com/62317649/88460818-49cad780-cec9-11ea-9eee-d5f1c857a4de.png)
+
+### Mengatur Koneksi HTTP Angular
+1. Yang kita lakukan adalah memasang modul HTTP pada *app.module.ts*, seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/88459967-28ff8380-cec3-11ea-9bfc-3a2d88be42fe.png)
+
+2. Setelah itu membuat *api.servise.ts* dengan perintah **ng g services api**
+
+   ![image](https://user-images.githubusercontent.com/62317649/88460061-af1bca00-cec3-11ea-9138-e9612417b1d2.png)
+
+3. Jika sudah kemudian, tuliskan code sesuai dengan module pada *api.service.ts*
+
+   ![image](https://user-images.githubusercontent.com/62317649/88460134-310bf300-cec4-11ea-8764-6699a0da8381.png)
+
+4. Selanjutnya membuat fungsi pada *api.service.ts*
+
+   ![image](https://user-images.githubusercontent.com/62317649/88460503-dde76f80-cec6-11ea-9a5d-cfdbb0692906.png)
+
+5. Kemudian tambahkan code sesuai pada modul di *app.component.ts*
+
+   ![image](https://user-images.githubusercontent.com/62317649/88460711-5d297300-cec8-11ea-88e9-bd165e06b7d0.png)
+
+6. Jika sudah semua, kemudian buka aplikasi xampp untuk mengaktifkan apache dan mysql. Baru pada localhost:4200 tekan ctrl+shift+i kemudian klik status, jika masih merah pada status tandanya belum aktif, jika sudah aktif maka tandanya akan seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/88461149-420c3280-cecb-11ea-8637-c6593484b1cf.png)
+
+   

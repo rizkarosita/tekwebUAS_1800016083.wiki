@@ -94,7 +94,7 @@ Bismillahirrahmanirrahim
 
    ![image](https://user-images.githubusercontent.com/62317649/88458513-c5705880-ceb8-11ea-86b2-1a94cda66441.png)
 
-### Dialog Penambahan Alamat
+### Dialog Penambahan Tamu
 
 1. Lalu membuat modul dialog, form, dan input tambahkan pada *app.module.ts*, seperti di bawah ini
 
@@ -120,7 +120,7 @@ Bismillahirrahmanirrahim
 
    ![image](https://user-images.githubusercontent.com/62317649/88458437-43802f80-ceb8-11ea-9749-b36232240f7c.png)
 
-7. Menambahkan trigger pada tomol **tambah tamu**, dengan menggunakan perintah (click)="tambahTamu()" pada file *app.component.html*
+7. Menambahkan trigger pada tomol **tambah daftar tamu**, dengan menggunakan perintah (click)="buatTamu()" pada file *app.component.html*
 
    ![image](https://user-images.githubusercontent.com/62317649/88458493-8e9a4280-ceb8-11ea-887f-7fd2955c5b75.png)
 
@@ -174,6 +174,78 @@ Bismillahirrahmanirrahim
 5. Selanjutnya tambahkan fungsi konfirmasi() pada dialog-konfirmasi/dialog-konfirmasi.component.ts
 
    ![image](https://user-images.githubusercontent.com/62317649/88460818-49cad780-cec9-11ea-9eee-d5f1c857a4de.png)
+
+### Membuat rest-api dengan menggunakan CodeIgniter 4
+1. Kita siapkan terlebih dahulu databasenya. Namai database *tamu* dan membuat tabel dengan nama *user* dan isikan seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/88470921-add2b780-cf2c-11ea-8bcc-cf131907573f.png)
+
+2. Jika sudah kita isi tabel tersebut seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/88470990-70225e80-cf2d-11ea-9cdc-ea6f3e3e6385.png)
+
+3. Karena saya sudah download CodeIgniter, maka saya ekstrak dan namai folder tersebut dengan nama restapi
+
+   ![image](https://user-images.githubusercontent.com/62317649/88471017-c1cae900-cf2d-11ea-969e-47e0dfacef0e.png)
+
+4. Lalu kita atur terlebih dahulu koneksi ke databasenya, pada file app/config/database.php. Pada database sesuaikan dengan nama database yang kalian uat masing-masing
+
+   ![image](https://user-images.githubusercontent.com/62317649/88471036-1f5f3580-cf2e-11ea-86df-27e51d58c742.png)
+
+5. Kemudian rename file env menjadi .env dan ubah pada bagian *production* menjadi *development* agar mengetahui error di bagian mana
+
+   ![image](https://user-images.githubusercontent.com/62317649/88471056-71a05680-cf2e-11ea-8ea9-c9b7e15369f1.png)
+
+6. Kemudian kita membuat file model dengan nama *tamuModel.php* pada folder app/Models seperti di bawah ini sesuaikan dengan isi tabel masing-masing ya teman-teman
+
+   ![image](https://user-images.githubusercontent.com/62317649/88471077-b926e280-cf2e-11ea-9b3b-aebe02fef63c.png)
+
+7. Lalu kita membuat file Controller dengan nama file *tamu.php*
+
+   ![image](https://user-images.githubusercontent.com/62317649/88471892-386ce400-cf38-11ea-84b6-bd24dee971ce.png)
+
+   ![image](https://user-images.githubusercontent.com/62317649/88471902-55a1b280-cf38-11ea-9069-628a38d10b3f.png)
+
+   ![image](https://user-images.githubusercontent.com/62317649/88471911-766a0800-cf38-11ea-845c-0dce0c9a57c7.png)
+
+8. Jika sudah kita mengkonfigurasi Routes.php menjadi seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/88471165-fb045880-cf2f-11ea-907f-845f8bae1c24.png)
+
+   menjadi
+
+   ![image](https://user-images.githubusercontent.com/62317649/88471178-0fe0ec00-cf30-11ea-9c89-1205b966d5cb.png)
+
+9. Pada restful api ini memuat fungsi get/tamu, get/tamu/{id}, post/tamu, put/tamu/{id}, dan delete/tamu/{id}.
+10. Kemudian setelah selesai semua kita testing melalui POSTMAN dengan menghidupan CodeIgniter terlebih dahulu seperti biasa php spark serve
+
+   ![image](https://user-images.githubusercontent.com/62317649/88471355-c219b300-cf32-11ea-8281-d077733e57b9.png)
+
+11. Lalu buka POSTMAN untuk mengecek apakah sudah berhasil
+
+    a) Bawah ini bagian untuk get seluruh data dalam database
+
+       ![image](https://user-images.githubusercontent.com/62317649/88471495-82ec6180-cf34-11ea-9b35-ea8697198b68.png)
+
+       ![image](https://user-images.githubusercontent.com/62317649/88471546-d65eaf80-cf34-11ea-9c9d-7551d0625a0c.png)
+
+    b) Bawah ini bagian untuk get single
+
+       ![image](https://user-images.githubusercontent.com/62317649/88471607-7288b680-cf35-11ea-9851-ffe595b4cd87.png)
+
+    c) Bawah ini bagian untuk create new tamu (post), jika dapat notif status 201 maka data berhasil tersimpan dalam database
+
+       ![image](https://user-images.githubusercontent.com/62317649/88471754-d65faf00-cf36-11ea-9691-ddfb1761be0e.png)
+
+       Kemudian cek dalam database
+
+       
+
+       
+
+
+
+
 
 ### Mengatur Koneksi HTTP Angular
 1. Yang kita lakukan adalah memasang modul HTTP pada *app.module.ts*, seperti di bawah ini

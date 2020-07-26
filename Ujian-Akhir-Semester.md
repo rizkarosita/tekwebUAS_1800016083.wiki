@@ -12,6 +12,95 @@ Membuat Buku Pengunjung
 
    ![image](https://user-images.githubusercontent.com/62317649/88482685-1fdae900-cf8d-11ea-994a-9a6950a1f562.png)
 
+3. Tambahkan dahulu beberapa file yang belum terdapat saat penginstalan
+
+   ![image](https://user-images.githubusercontent.com/62317649/88482985-05097400-cf8f-11ea-94e2-86dde914584b.png)
+
+4. Kemudian buat module dengan perintah **ng g module buku-tamu**
+
+   ![image](https://user-images.githubusercontent.com/62317649/88483056-9c6ec700-cf8f-11ea-8913-2e91d129fab3.png)
+
+   Maka halaman akan menjadi seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/88483093-d8a22780-cf8f-11ea-8039-f75b42f1f1ca.png)
+
+5. Selanjutnya kita membuat halaman login dengan menggunakan perintah **ng g c login**
+
+   ![image](https://user-images.githubusercontent.com/62317649/88483130-0edfa700-cf90-11ea-9133-fb987c2f7adc.png)
+
+   Maka akan terdapat beberapa file seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/88483179-5d8d4100-cf90-11ea-815f-febb915b76dd.png)
+
+6. Lalu kita membuat halaman untuk buku-tamu dengan menggunakan perintah **ng g c buku-tamu**
+
+   ![image](https://user-images.githubusercontent.com/62317649/88483544-c5dd2200-cf92-11ea-94f9-1172980cbdc1.png)
+
+7. Jika sudah kita membuat beberapa halam untuk detail dari buku-tamu tersebut
+
+   a) Dengan perintah ng g c buku-tamu/tambahtamu
+
+      ![image](https://user-images.githubusercontent.com/62317649/88483645-629fbf80-cf93-11ea-869c-5da82a98ee76.png)
+
+   b) Dengan perintah ng g c buku-tamu/namabuku
+
+      ![image](https://user-images.githubusercontent.com/62317649/88483681-bb6f5800-cf93-11ea-8066-985856247a31.png)
+
+   c) Dengan perintah ng g c buku-tamu/dialogkonfirmasi
+
+      ![image](https://user-images.githubusercontent.com/62317649/88483708-de017100-cf93-11ea-97c0-b2a851f7327b.png)
+
+   Maka akan terdapat beberapa folder di dalam buku-tamu seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/88483727-00938a00-cf94-11ea-9e32-e2d85aba896c.png)
+
+8. Selanjutnya memasang material design dengan perintah **ng add @angular/material**
+
+   ![image](https://user-images.githubusercontent.com/62317649/88483901-0ccc1700-cf95-11ea-8e60-23bff28b97b0.png)
+
+9. Lalu kita membuat folder terlebih dahulu di app dengan nama material dan buat file dengan nama material.ts
+
+   ![image](https://user-images.githubusercontent.com/62317649/88484027-c9be7380-cf95-11ea-958c-2485a48cba05.png)
+
+10. Kemudian isikan material.ts dengan code seperti di bawah ini
+
+    ![image](https://user-images.githubusercontent.com/62317649/88484976-e0b49400-cf9c-11ea-8fdf-b797774aba42.png)
+
+    ![image](https://user-images.githubusercontent.com/62317649/88484990-f4f89100-cf9c-11ea-8954-e054e4cb9989.png)
+
+11. Buka file *app.module.ts* dan import modul-modul material
+
+    ![image](https://user-images.githubusercontent.com/62317649/88484067-26219300-cf96-11ea-8852-cdca4d28adf2.png)
+
+12. Lalu kita mengatur router. Buka file *app.component.html*
+
+    ![image](https://user-images.githubusercontent.com/62317649/88484095-6bde5b80-cf96-11ea-8b43-d95c6054ee34.png)
+
+13. Kemudian buka file *app.routing-module.ts* dan sesuaikan kode menjadi seperti berikut
+
+    ![image](https://user-images.githubusercontent.com/62317649/88484113-93cdbf00-cf96-11ea-9ef2-dd2dc9cd6ffa.png)
+
+14. Maka tampilan sementara akan menjadi seperti di bawah ini
+
+    ![image](https://user-images.githubusercontent.com/62317649/88485599-2d01d300-cfa1-11ea-9243-0d38a926af4c.png)
+
+15. Kemudian kita buka file *app-routing.module.ts* untuk mengatur router buku-tamu
+
+    ![image](https://user-images.githubusercontent.com/62317649/88485290-f62abd80-cf9e-11ea-98e0-c848db321b7b.png)
+
+16. Selanjutnya untuk menambahkan router pada BukuTamuModule. Buka file *buku-tamu/buku-tamu.module.ts*
+
+    ![image](https://user-images.githubusercontent.com/62317649/88485975-90d9cb00-cfa4-11ea-9624-1c10e923661d.png)
+
+17. Update file *buku-tamu.component.html** dengan code seperti di bawah ini
+
+    ![image](https://user-images.githubusercontent.com/62317649/88485564-e8763780-cfa0-11ea-874f-708341d74557.png)
+
+18. 
+
+   
+
+
 #### Memulai angular
 
 1. Membuka cmd terlebih dahulu pada direktori D dengan menuliskan perintah ng new buku-tamu --skip-install. Karena di laptop saya tidak bisa menggunakan perintah ng new buku-tamu, sama seperti dahulu ketika membuat buku-alamat.

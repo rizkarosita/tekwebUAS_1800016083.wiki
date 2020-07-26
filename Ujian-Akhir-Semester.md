@@ -1,6 +1,19 @@
-Membuat buku tamu
+Membuat Buku Pengunjung
+
+### Membuat angular untuk menyambung ke login
+
+1. Membuka cmd terlebih dahulu pada direktori D dengan menuliskan perintah ng new Buku-Pengunjung --skip-install. Karena di laptop saya tidak bisa menggunakan perintah ng new Buku-Pengunjung, sama seperti dahulu ketika membuat buku-alamat.
+
+   ![image](https://user-images.githubusercontent.com/62317649/88482649-de4a3e00-cf8c-11ea-9102-a2b627cf785f.png)
+
+   ![image](https://user-images.githubusercontent.com/62317649/88482665-f457fe80-cf8c-11ea-8aa2-5a92e5933cc6.png)
+
+2. Jika sudah tuliskan perintah cd Buku-Pengunjung
+
+   ![image](https://user-images.githubusercontent.com/62317649/88482685-1fdae900-cf8d-11ea-994a-9a6950a1f562.png)
 
 #### Memulai angular
+
 1. Membuka cmd terlebih dahulu pada direktori D dengan menuliskan perintah ng new buku-tamu --skip-install. Karena di laptop saya tidak bisa menggunakan perintah ng new buku-tamu, sama seperti dahulu ketika membuat buku-alamat.
 
    ![image](https://user-images.githubusercontent.com/62317649/88399678-714e7100-cdf1-11ea-8596-79173ab852ff.png)
@@ -265,7 +278,7 @@ Membuat buku tamu
 
 4. Selanjutnya membuat fungsi pada *api.service.ts*
 
-   ![image](https://user-images.githubusercontent.com/62317649/88460503-dde76f80-cec6-11ea-9a5d-cfdbb0692906.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88481768-83faae80-cf87-11ea-9c87-880db3f5e874.png)
 
 5. Kemudian tambahkan code sesuai pada modul di *app.component.ts*
 
@@ -273,6 +286,6 @@ Membuat buku tamu
 
 6. Jika sudah semua, kemudian buka aplikasi xampp untuk mengaktifkan apache dan mysql. Baru pada localhost:4200 tekan ctrl+shift+i kemudian klik status, jika masih merah pada status tandanya belum aktif, jika sudah aktif maka tandanya akan seperti di bawah ini
 
-   ![image](https://user-images.githubusercontent.com/62317649/88461149-420c3280-cecb-11ea-8637-c6593484b1cf.png)
+   
 
    

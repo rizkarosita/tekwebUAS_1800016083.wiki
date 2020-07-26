@@ -217,6 +217,7 @@ Membuat buku tamu
 9. Pada restful api ini memuat fungsi get/tamu, get/tamu/{id}, post/tamu, put/tamu/{id}, dan delete/tamu/{id}.
 
 10. Jika sudah kita lakukan testing melalui POSTMAN
+
     a) Bagian ini menampilkan seluruh isi database dengan menggunakan GET
 
        ![image](https://user-images.githubusercontent.com/62317649/88480620-1d729200-cf81-11ea-8345-fdfc4c77467c.png)

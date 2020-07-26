@@ -1,6 +1,4 @@
-Bismillahirrahmanirrahim
-
-**Membuat buku tamu**
+Membuat buku tamu
 
 #### Memulai angular
 1. Membuka cmd terlebih dahulu pada direktori D dengan menuliskan perintah ng new buku-tamu --skip-install. Karena di laptop saya tidak bisa menggunakan perintah ng new buku-tamu, sama seperti dahulu ketika membuat buku-alamat.
@@ -178,11 +176,11 @@ Bismillahirrahmanirrahim
 ### Membuat rest-api dengan menggunakan CodeIgniter 4
 1. Kita siapkan terlebih dahulu databasenya. Namai database *tamu* dan membuat tabel dengan nama *user* dan isikan seperti di bawah ini
 
-   ![image](https://user-images.githubusercontent.com/62317649/88470921-add2b780-cf2c-11ea-8bcc-cf131907573f.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88479404-1e9fc100-cf79-11ea-8e3e-30c2ee1a60f4.png)
 
 2. Jika sudah kita isi tabel tersebut seperti di bawah ini
 
-   ![image](https://user-images.githubusercontent.com/62317649/88473210-6f95c200-cf45-11ea-9e29-11ab5fe5b216.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88479487-b30a2380-cf79-11ea-8de5-72d8fbae672a.png)
 
 3. Karena saya sudah download CodeIgniter, maka saya ekstrak dan namai folder tersebut dengan nama restapi
 
@@ -198,35 +196,58 @@ Bismillahirrahmanirrahim
 
 6. Kemudian kita membuat file model dengan nama *tamuModel.php* pada folder app/Models seperti di bawah ini sesuaikan dengan isi tabel masing-masing ya teman-teman
 
-   
+   ![image](https://user-images.githubusercontent.com/62317649/88480311-8953fb00-cf7f-11ea-8f39-4431b90eecd9.png)
+
 7. Lalu kita membuat file Controller dengan nama file *tamu.php*
+
+   ![image](https://user-images.githubusercontent.com/62317649/88480321-9ffa5200-cf7f-11ea-89d0-0131849f60ef.png)
+
+   ![image](https://user-images.githubusercontent.com/62317649/88480344-b43e4f00-cf7f-11ea-832c-20e5e0e35f33.png)
+
+   ![image](https://user-images.githubusercontent.com/62317649/88480409-ddf77600-cf7f-11ea-9f0e-ae12d518e22d.png)
+
 8. Jika sudah kita mengkonfigurasi Routes.php menjadi seperti di bawah ini
 
    ![image](https://user-images.githubusercontent.com/62317649/88471165-fb045880-cf2f-11ea-907f-845f8bae1c24.png)
 
-   menjadi
+   Menjadi
 
    ![image](https://user-images.githubusercontent.com/62317649/88471178-0fe0ec00-cf30-11ea-9c89-1205b966d5cb.png)
 
 9. Pada restful api ini memuat fungsi get/tamu, get/tamu/{id}, post/tamu, put/tamu/{id}, dan delete/tamu/{id}.
-10. Kemudian setelah selesai semua kita testing melalui POSTMAN dengan menghidupan CodeIgniter terlebih dahulu seperti biasa php spark serve
 
-   ![image](https://user-images.githubusercontent.com/62317649/88471355-c219b300-cf32-11ea-8281-d077733e57b9.png)
+10. Jika sudah kita lakukan testing melalui POSTMAN
+    a) Bagian ini menampilkan seluruh isi database dengan menggunakan GET
 
-11. Lalu buka POSTMAN untuk mengecek apakah sudah berhasil
+       ![image](https://user-images.githubusercontent.com/62317649/88480620-1d729200-cf81-11ea-8345-fdfc4c77467c.png)
 
-    a) Bawah ini bagian untuk get seluruh data dalam database
-    b) Bawah ini bagian untuk get single
-    c) Bawah ini bagian untuk create new tamu (post), jika dapat notif status 201 maka data berhasil tersimpan dalam database
-       Kemudian cek dalam database
+    b) Bagian ini menampilkan data dari database sesuai id yang dipilih
 
-       
+       ![image](https://user-images.githubusercontent.com/62317649/88480736-ee105500-cf81-11ea-8bae-ddc637bd4670.png)
 
-       
+    c) Bagian ini menampilkan data setelah di tambah dengan method POST
 
+       ![image](https://user-images.githubusercontent.com/62317649/88480842-873f6b80-cf82-11ea-8e68-3cd0c05ef52f.png)
 
+       Kemudian di cek dalam database
 
+       ![image](https://user-images.githubusercontent.com/62317649/88481110-c3bf9700-cf83-11ea-833f-5640cbf6b2c0.png)
 
+    d) Bagian ini menampilkan data setelah di update dengan method PUT
+
+       ![image](https://user-images.githubusercontent.com/62317649/88481140-eea9eb00-cf83-11ea-9f83-17600b4a69f6.png)
+
+       Kemudian di cek dalam database
+
+       ![image](https://user-images.githubusercontent.com/62317649/88481153-04b7ab80-cf84-11ea-98cd-71edbc45d711.png)
+
+    e) Bagian ini menampilkan data setelah di hapus dengan method DELETE
+
+       ![image](https://user-images.githubusercontent.com/62317649/88481203-4b0d0a80-cf84-11ea-9836-defb3722c8d0.png)
+
+       Kemudian di cek dalam database
+
+       ![image](https://user-images.githubusercontent.com/62317649/88481219-5eb87100-cf84-11ea-85a6-daebb98052a1.png) 
 
 ### Mengatur Koneksi HTTP Angular
 1. Yang kita lakukan adalah memasang modul HTTP pada *app.module.ts*, seperti di bawah ini

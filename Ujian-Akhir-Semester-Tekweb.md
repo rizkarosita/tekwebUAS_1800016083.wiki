@@ -173,7 +173,7 @@ e. Bagian ini menampilkan data setelah di hapus dengan method DELETE
 
 4. Jika sudah maka isikan code seperti di bawah ini pada file api.service.ts
 
-   ![image](https://user-images.githubusercontent.com/62317649/88517809-a0472b80-d019-11ea-82bf-268366941fb6.png)
+   ![11](https://user-images.githubusercontent.com/62317649/88577851-da441c00-d071-11ea-9876-ab0cf0b7afb9.PNG)
 
 5. Selanjutnya buka aplikasi.component.ts dan tambahkan beberapa code
 

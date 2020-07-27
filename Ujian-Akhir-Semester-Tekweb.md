@@ -38,7 +38,6 @@ Bagian Login
 
       ![image](https://user-images.githubusercontent.com/62317649/88507387-805a3c80-d006-11ea-9ba5-b84372b8d3a8.png)
 
-
    b) Lalu buka file login.component.html dan isikan code seperti di bawah ini
 
       ![image](https://user-images.githubusercontent.com/62317649/88507465-ab449080-d006-11ea-90f8-1885e3cebeb3.png)

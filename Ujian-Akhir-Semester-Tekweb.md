@@ -34,21 +34,21 @@
 
 Bagian Login
 
-   a) Buka file app.component.html dan isikan code seperti di bawah ini
+a. Buka file app.component.html dan isikan code seperti di bawah ini
 
-      ![image](https://user-images.githubusercontent.com/62317649/88507387-805a3c80-d006-11ea-9ba5-b84372b8d3a8.png)
+   ![2(judultoolbar)](https://user-images.githubusercontent.com/62317649/88571061-44a38f00-d067-11ea-873f-0b9ff2d38b7d.PNG)
 
-   b) Lalu buka file login.component.html dan isikan code seperti di bawah ini
+b. Lalu buka file login.component.html dan isikan code seperti di bawah ini
 
-      ![image](https://user-images.githubusercontent.com/62317649/88507465-ab449080-d006-11ea-90f8-1885e3cebeb3.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88507465-ab449080-d006-11ea-90f8-1885e3cebeb3.png)
 
-   c) Buka file login.component.css dan isikan code seperti di bawah ini
+c. Buka file login.component.css dan isikan code seperti di bawah ini
 
-      ![image](https://user-images.githubusercontent.com/62317649/88507541-d929d500-d006-11ea-916d-16819a48bb68.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88507541-d929d500-d006-11ea-916d-16819a48bb68.png)
 
-   d) Lanjut kita buka file login.component.ts dan isikan code seperti di bawah ini
+d. Lanjut kita buka file login.component.ts dan isikan code seperti di bawah ini
 
-      ![image](https://user-images.githubusercontent.com/62317649/88507702-3160d700-d007-11ea-8376-cc4d56c273b0.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88507702-3160d700-d007-11ea-8376-cc4d56c273b0.png)
 
    Tampilan akan menjadi seperti dibawah ini
 
@@ -56,13 +56,13 @@ Bagian Login
 
 Bagian Aplikasi
 
-   a) Buka file aplikasi.component.html dan isikan code seperti di bawah ini
+a. Buka file aplikasi.component.html dan isikan code seperti di bawah ini
 
-      ![image](https://user-images.githubusercontent.com/62317649/88507987-dda2bd80-d007-11ea-9655-1025b2d943fd.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88507987-dda2bd80-d007-11ea-9655-1025b2d943fd.png)
 
-   b) Tambahkan css pada file aplikasi.component.css
+b. Tambahkan css pada file aplikasi.component.css
 
-      ![image](https://user-images.githubusercontent.com/62317649/88508055-104cb600-d008-11ea-8144-32f23726b7a2.png)
+  ![7(apk cmp css)](https://user-images.githubusercontent.com/62317649/88571884-87199b80-d068-11ea-91ba-ab8248ba7e8b.PNG)
 
    Maka tampilan akan menjadi seperti di bawah ini
 
@@ -70,21 +70,21 @@ Bagian Aplikasi
 
 5. Memuat dialog untuk menambahkan data
 
-   a) Membuat component baru di cmd dengan menuliskan perintah **ng g c tambah-pengunjung**
+a. Membuat component baru di cmd dengan menuliskan perintah **ng g c tambah-pengunjung**
 
-      ![4](https://user-images.githubusercontent.com/62317649/88508534-34f55d80-d009-11ea-8e6f-9c43c326e3c8.PNG)
+   ![4](https://user-images.githubusercontent.com/62317649/88508534-34f55d80-d009-11ea-8e6f-9c43c326e3c8.PNG)
 
-   b) Buka file tambah-pengunjung.component.html dan isikan code seperti di bawah ini
+b. Buka file tambah-pengunjung.component.html dan isikan code seperti di bawah ini
 
-      ![image](https://user-images.githubusercontent.com/62317649/88508662-974e5e00-d009-11ea-9c74-bfba792d7fe4.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88508662-974e5e00-d009-11ea-9c74-bfba792d7fe4.png)
 
-   c) Lalu buka app.module.ts dan tambahkan entryComponents seperti di bawah ini
+c. Lalu buka app.module.ts dan tambahkan entryComponents seperti di bawah ini
 
-      ![image](https://user-images.githubusercontent.com/62317649/88508791-d54b8200-d009-11ea-999b-80e47542560b.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88508791-d54b8200-d009-11ea-999b-80e47542560b.png)
 
-   d) Buka file aplikasi.component.ts dan tambahkan beberapa code seperti berikut
+d. Buka file aplikasi.component.ts dan tambahkan beberapa code seperti berikut
 
-      ![image](https://user-images.githubusercontent.com/62317649/88509210-c913f480-d00a-11ea-937a-03f8b45fdbfc.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88509210-c913f480-d00a-11ea-937a-03f8b45fdbfc.png)
 
    Maka tampilan akan menjadi seperti di bawah ini
 
@@ -121,45 +121,41 @@ Bagian Aplikasi
    ![image](https://user-images.githubusercontent.com/62317649/88512239-73424b00-d010-11ea-9d57-f9c5ffe80960.png)
 7. Jika sudah kita mengkonfigurasi Routes.php menjadi seperti di bawah ini
 
-   ![image](https://user-images.githubusercontent.com/62317649/88471165-fb045880-cf2f-11ea-907f-845f8bae1c24.png)
-
-   Menjadi
-
-   ![image](https://user-images.githubusercontent.com/62317649/88512349-a1c02600-d010-11ea-863f-c2c0afbae739.png)
+   ![9 routes](https://user-images.githubusercontent.com/62317649/88571379-c398c780-d067-11ea-85ea-c8466b82c69f.PNG)
 
 8. Jika sudah kita lakukan testing melalui POSTMAN
 
-    a) Bagian ini menampilkan seluruh isi database dengan menggunakan GET
+a. Bagian ini menampilkan seluruh isi database dengan menggunakan GET
 
-      ![image](https://user-images.githubusercontent.com/62317649/88513846-4479a400-d013-11ea-89b2-8b2ba58e82a7.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88513846-4479a400-d013-11ea-89b2-8b2ba58e82a7.png)
 
-    b) Bagian ini menampilkan data dari database sesuai id yang dipilih dengan method GET menunjuk pada id
+b. Bagian ini menampilkan data dari database sesuai id yang dipilih dengan method GET menunjuk pada id
 
-       ![image](https://user-images.githubusercontent.com/62317649/88514064-a1755a00-d013-11ea-89ec-1929929928f5.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88514064-a1755a00-d013-11ea-89ec-1929929928f5.png)
 
-    c) Bagian ini menampilkan data setelah di tambah dengan method POST
+c. Bagian ini menampilkan data setelah di tambah dengan method POST
 
-       ![image](https://user-images.githubusercontent.com/62317649/88514278-fb761f80-d013-11ea-872d-42a78d051efc.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88514278-fb761f80-d013-11ea-872d-42a78d051efc.png)
 
-       Kemudian di cek dalam database
+    Kemudian di cek dalam database
 
-       ![image](https://user-images.githubusercontent.com/62317649/88514326-13e63a00-d014-11ea-9aa4-88453e2385e2.png)
+    ![image](https://user-images.githubusercontent.com/62317649/88514326-13e63a00-d014-11ea-9aa4-88453e2385e2.png)
 
-    d) Bagian ini menampilkan data setelah di update dengan method PUT
+d. Bagian ini menampilkan data setelah di update dengan method PUT
 
-       ![image](https://user-images.githubusercontent.com/62317649/88514552-7fc8a280-d014-11ea-916c-170b4e3ba11a.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88514552-7fc8a280-d014-11ea-916c-170b4e3ba11a.png)
 
-       Kemudian di cek dalam database
+   Kemudian di cek dalam database
 
-      ![image](https://user-images.githubusercontent.com/62317649/88514594-92db7280-d014-11ea-8818-a4ae5afec67c.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88514594-92db7280-d014-11ea-8818-a4ae5afec67c.png)
 
-    e) Bagian ini menampilkan data setelah di hapus dengan method DELETE
+e. Bagian ini menampilkan data setelah di hapus dengan method DELETE
 
-       ![image](https://user-images.githubusercontent.com/62317649/88514657-aedf1400-d014-11ea-9e29-e249cfe58cc7.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88514657-aedf1400-d014-11ea-9e29-e249cfe58cc7.png)
 
-       Kemudian di cek dalam database
+   Kemudian di cek dalam database
 
-       ![image](https://user-images.githubusercontent.com/62317649/88514709-c0282080-d014-11ea-9ea3-2adea68a0fba.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88514709-c0282080-d014-11ea-9ea3-2adea68a0fba.png)
 
 ## Menghubungkan angular dan CodeIgniter
 
@@ -182,3 +178,55 @@ Bagian Aplikasi
 5. Selanjutnya buka aplikasi.component.ts dan tambahkan beberapa code
 
    ![image](https://user-images.githubusercontent.com/62317649/88518343-84905500-d01a-11ea-803a-1bb1cca23ed9.png)
+
+## Menampilkan data ke user interface
+
+1. Buka file aplikasi.component.html dan ubah code menjadi seperti di bawah ini
+
+   ![image](https://user-images.githubusercontent.com/62317649/88572454-5dad3f80-d069-11ea-855b-338f62455b59.png)
+
+
+## Membuat fungsi insert data
+
+1. Buka file api.service.ts dan buat fungsi simpan()
+
+   ![image](https://user-images.githubusercontent.com/62317649/88572845-09ef2600-d06a-11ea-8f5a-2e353d86afd5.png)
+
+2. Kemudian tambahkan code di tambah-pengunjung.component.ts
+
+   ![image](https://user-images.githubusercontent.com/62317649/88573792-7ae30d80-d06b-11ea-893a-102fd0cb4155.png)
+
+3. Jika sudah tambahkan code dalam tambah-pengunjung.component.html
+
+   ![image](https://user-images.githubusercontent.com/62317649/88574105-fe046380-d06b-11ea-88e8-aeb301263c53.png)
+
+## Membuat fungsi edit data
+
+1. Buka kembali api.service.ts dan tambahkan fungsi ubah
+
+   ![image](https://user-images.githubusercontent.com/62317649/88574294-4f145780-d06c-11ea-864c-e8bf21e7d624.png)
+
+2. Tambahkan fungsi edit dalam file aplikasi.component.ts
+
+   ![image](https://user-images.githubusercontent.com/62317649/88574835-1e80ed80-d06d-11ea-8411-268e71c81045.png)
+
+3. Tambahkan trigger click di aplikasi.component.html
+
+   ![image](https://user-images.githubusercontent.com/62317649/88576414-9d772580-d06f-11ea-8d43-902a8e0650c5.png)
+
+4. Selanjutnya buka tambah-pengunjung.component.ts
+
+  ![image](https://user-images.githubusercontent.com/62317649/88576858-4a51a280-d070-11ea-89f4-477babbebab6.png)
+
+## Membuat fungsi hapus data
+1. Buka kembali api.service.ts dan tambahkan fungsi hapus
+
+   ![image](https://user-images.githubusercontent.com/62317649/88577106-a6b4c200-d070-11ea-821a-522056b3707c.png)
+
+2. Tambahkan fungsi hapus dalam file aplikasi.component.ts
+
+   ![image](https://user-images.githubusercontent.com/62317649/88577334-0ad78600-d071-11ea-98c4-a21dae103b25.png)
+
+3. Tambahkan trigger click di aplikasi.component.html
+
+   ![image](https://user-images.githubusercontent.com/62317649/88577458-3eb2ab80-d071-11ea-97c7-7a9eccf2248f.png)

@@ -137,9 +137,9 @@ c. Bagian ini menampilkan data setelah di tambah dengan method POST
 
    ![image](https://user-images.githubusercontent.com/62317649/88514278-fb761f80-d013-11ea-872d-42a78d051efc.png)
 
-    Kemudian di cek dalam database
+   Kemudian di cek dalam database
 
-    ![image](https://user-images.githubusercontent.com/62317649/88514326-13e63a00-d014-11ea-9aa4-88453e2385e2.png)
+   ![image](https://user-images.githubusercontent.com/62317649/88514326-13e63a00-d014-11ea-9aa4-88453e2385e2.png)
 
 d. Bagian ini menampilkan data setelah di update dengan method PUT
 

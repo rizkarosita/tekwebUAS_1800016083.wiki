@@ -230,3 +230,6 @@ e. Bagian ini menampilkan data setelah di hapus dengan method DELETE
 3. Tambahkan trigger click di aplikasi.component.html
 
    ![image](https://user-images.githubusercontent.com/62317649/88577458-3eb2ab80-d071-11ea-97c7-7a9eccf2248f.png)
+
+
+Pesan : Maaf pak untuk project kali ini saya tidak maksimal, karena saya sudah mentok. Sekiranya sekarang apa adanya, mungkin dilain hari saya akan belajar lagi. Terima kasih, Pak.
